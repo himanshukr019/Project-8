@@ -3,58 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Information - Form</title>
 </head>
-<body style="background-color: rgb(255, 99, 156);">
-    <center><h2>Registration Form</h2></center>
-    <form>
+<body>
+<form>
+    <h2>Student Form</h2>
+    <p>Please Fill Out The Form Below </p>
+    <hr>
+    <h3>Personal Detail</h3>
 
-        <fieldset>
-            <legend>Personal Information</legend>
-            <label for="name">Name :</label>
-            <input type="text" id="name" name ="name"><br>
-            
-            <br>
+    <label for="fname">First Name:</label>
+    <input type="text" name="firstname" id="fname" placeholder="eg. Aman" required><br><br>
 
-            <label for="email">Email :</label>
-            <input type="email" id ="email" name ="email"><br>
-            <br>
-            <label for="password">Password :</label>
-            <input type="password" id="password" name="password"><br>
-        </fieldset>
+    <label for="lname">Last Name:</label>
+    <input type="text" id="lname" name="lastname" placeholder="eg. kumar" required><br><br>
 
-        <fieldset>
-            <legend>Gender</legend>
-            <input type="radio" id="male" name ="gender">
-            <label for="male">Male</label>
-            
-            <br>
+    <label for="dob">Date Of Birth:</label>
+    <input type="date" id="dob" value="DOB" required><br><br>
 
-            <input type="radio" id="female" name ="gender">
-            <label for="female">Female</label>
-            <br>
-            <input type="radio" id="other" name ="gender">
-            <label for="other">Other</label>
-        </fieldset>
+    <label for="gender">Gender:</label><br>
 
-        <fieldset>
-            <legend>Skills</legend>
-            <label for="skills">Select Your Skills :</label><br>
-            <select id="skills" name="skills">
-                <option>C Language</option>
-                <option>Core Java</option>
-                <option>Data Structures</option>
-                <option>HTML</option>
-                <option>CSS</option>
-            </select><br>
-            
-            <br>
+    <input type="radio" name="gender" id="male" value="male">
+    <label for="male">Male</label><br>
 
-            <label for="about">About You :</label>
-            <textarea id="about" name="about" rows="2" cols="20"></textarea>
-        </fieldset>
+    <input type="radio" name="gender" id="female" value="female">
+    <label for="female">Female</label><br>
 
-    </form>
-    <center><h4>Fill Correct Details</h4></center>
+    <input type="radio" name="gender" id="other" value="other">
+    <label for="other">Other</label><br><br>
+
+    <label>Upload Your File :</label><br>
+    <input type="file" required>
+
+    <hr>
+
+    <h3>Contact Information</h3>
+    <label for="email">Email :</label>
+    <input type="email" name="email" id="email" placeholder="abcgmail.com"><br><br>
+
+    <label for="phone">Phone no.</label>
+    <input type="tel" id="phone" name="phone" placeholder="924656xxxx"><br><br>
+
+    <label for="textarea">Mail Adressing</label><br>
+    <textarea type="Address" id="textarea" rows="10" col="10"></textarea>
+
+    <hr>
+
+    <h3>Academics Details</h3>
+    <label for="course">Course:</label>
+    <select name="course" id="course">
+        <option value="cse">CSE</option>
+        <option value="civil">Civil</option>
+        <option value="mechanical">Mechanical</option>
+        <option value="ece">ECE</option>
+        <option value="bca">BCA</option>
+        <option value="mca">MCA</option>
+    </select>
+
+    <hr>
+
+    <h3 name="intrest">Extra Activities :</h3>
+    <input type="checkbox" id="football" name="intrest">
+    <label for="football">Football</label><br>
+    <input type="checkbox" name="intrest" id="cricket">
+    <label for="cricket">Cricket</label><br>
+    <input type="checkbox" name="intrest" id="badminton">
+    <label for="badminton">Badminton</label><br>
+    <input type="checkbox" name="intrest" id="vollyball">
+    <label for="vollyball">Vollyball</label>
+    
+</form>
+<hr>
+<h3>Create Your Account :</h3>
+<label for="password">Password:</label>
+<input type="password" id="password" name="password">
+
+<br><br><label for="securityq"> Security Question :</label>
+<select>
+    <option value="human">Are You A Human</option>
+    <option value="robot">Are You A Robot</option>
+    <option value="kid">Are You A kid</option>
+</select>
+<br><br>
+<label for="secure">Security name:</label>
+<input type="text" id="secure">
+<br><br>
+<input type="checkbox" id="terms">
+<lable for="terms">i agree with all term and conditins</lable>
+<br><br>
+<button type="submit">Submit</button>
+<button type="reset">Clear Form</button>
 </body>
 </html>
